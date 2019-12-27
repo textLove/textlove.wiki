@@ -15,3 +15,7 @@ https://cleartax.in/s/income-tax
 https://smmry.com/api
 
 https://resoomer.com/en/
+
+=== Blogs
+
+https://ai.googleblog.com/2016/08/text-summarization-with-tensorflow.html
