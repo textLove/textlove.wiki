@@ -3,4 +3,15 @@ https://sarahsanderson79.weebly.com/visual-summaries.html
 
 == Text Summary APIs
 
+
+=== Text
+
+```
+https://cleartax.in/s/income-tax
+```
+
+=== Tools
+
 https://smmry.com/api
+
+https://resoomer.com/en/
