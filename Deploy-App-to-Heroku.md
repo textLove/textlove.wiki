@@ -79,4 +79,9 @@ heroku logs --tail
 
 This might give you a hint on what's wrong.
 
+### Accessing MongoDB from admin UI
+
+```bash
+heroku addons:open mongolab
+```
 ---
