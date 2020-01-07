@@ -61,12 +61,19 @@ heroku addons:create mongolab:sandbox
 ```
 It installs the add-on with the "Sandbox" plan which is free, for more information about the MongoDB add-on and other plans see the add-on [details page](https://elements.heroku.com/addons/mongolab) on the Heroku website.
 
-6 . Push your app to __Heroku__ like pushing to GitHub expect for `origin` you have `heroku` (you will see a wall of code).
+
+6 . Install nodejs build pack
+
+```bash
+heroku create --buildpack https://github.com/heroku/heroku-buildpack-nodejs.git
+```
+
+7 . Push your app to __Heroku__ like pushing to GitHub expect for `origin` you have `heroku` (you will see a wall of code).
 ```bash
 git push heroku master
 ```
 
-7 . Visit your newly create app by opening it via heroku:
+8 . Visit your newly create app by opening it via heroku:
 ```bash
 heroku open
 ```
