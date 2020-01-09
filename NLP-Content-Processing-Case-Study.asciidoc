@@ -6,6 +6,17 @@
 
 === Content (original text)
 
+```
+Some text
+```
+
 === Output after NLP (output of API)
 
+```
+Some output
+```
 === Comments (Findings/opinion on the quality of the output)
+
+```
+Some comments
+```
