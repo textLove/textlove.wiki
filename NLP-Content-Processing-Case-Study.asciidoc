@@ -1,0 +1,11 @@
+:toc:
+
+= Domain Name(General conversation: Eg:WhatsApp text)
+
+== Case1
+
+=== Content (original text)
+
+=== Output after NLP (output of API)
+
+=== Comments (Findings/opinion on the quality of the output)
